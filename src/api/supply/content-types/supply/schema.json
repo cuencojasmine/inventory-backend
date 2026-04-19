@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "supplies",
+  "info": {
+    "singularName": "supply",
+    "pluralName": "supplies",
+    "displayName": "Supply"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "item_name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": "integer",
+      "default": 0
+    },
+    "unit": {
+      "type": "string"
+    },
+    "min_threshold": {
+      "type": "integer",
+      "default": 10
+    }
+  }
+}
